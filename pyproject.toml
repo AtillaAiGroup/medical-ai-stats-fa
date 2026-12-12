@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medical-ai-stats-fa"
+version = "0.1.0"
+description = "Rigorous ML evaluation for medical tabular data — pure stdlib statistics (ROC/PR AUC, calibration, bootstrap CIs, decision curves, DeLong). AtillAI sample code."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI", email = "info@atillai.ir" }]
+keywords = ["medical-ai", "model-evaluation", "roc-auc", "calibration",
+            "decision-curve", "delong", "bootstrap", "statistics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://atillai.ir"
+
+[project.scripts]
+atillai-medstats = "medical_ai_stats_fa.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
