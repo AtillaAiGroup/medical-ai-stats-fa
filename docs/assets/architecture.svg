@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="640" viewBox="0 0 1240 640" role="img">
+<title>Architecture: auditable evaluation pipeline</title>
+<rect width="1240" height="640" fill="#FFFFFF"/>
+<rect width="1240" height="10" fill="#12355B"/>
+<text x="64.0" y="66.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86" text-anchor="start" letter-spacing="2.5">MEDICAL-AI-STATS-FA · ARCHITECTURE</text>
+<text x="64.0" y="118.0" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#12355B" text-anchor="start">Every number, checkable line by line.</text>
+<text x="64.0" y="150.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#5C6B7A" text-anchor="start">Pure Python standard library — no NumPy, no scikit-learn. Formulas live in the docstrings.</text>
+<rect x="64" y="196" width="252" height="128" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="64" y="196" width="7" height="128" fill="#0E7C86"/>
+<text x="86.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">CSV in · data.py</text>
+<text x="86.0" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">y_true, y_score (+ optional</text>
+<text x="86.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">subgroup / second model).</text>
+<text x="86.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Line-numbered parse errors;</text>
+<text x="86.0" y="311.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">SYNTHETIC label honoured.</text>
+<rect x="64" y="368" width="252" height="128" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="64" y="368" width="7" height="128" fill="#E4572E"/>
+<text x="86.0" y="399.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">Validate</text>
+<text x="86.0" y="423.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Labels ∈ {0,1}, scores ∈ [0,1],</text>
+<text x="86.0" y="443.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">both classes present —</text>
+<text x="86.0" y="463.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">undefined ratios report as</text>
+<text x="86.0" y="483.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">None, never silently 0.</text>
+<line x1="190" y1="324" x2="190" y2="364" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 190 364 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<rect x="404" y="196" width="300" height="78" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="404" y="196" width="7" height="78" fill="#0E7C86"/>
+<text x="426.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">Discrimination</text>
+<text x="426.0" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">ROC AUC (rank-based, ties</text>
+<text x="426.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">handled) · average precision</text>
+<line x1="316" y1="262" x2="400" y2="235" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 400 235 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<line x1="704" y1="235" x2="788" y2="324" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 788 324 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<rect x="404" y="288" width="300" height="78" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="404" y="288" width="7" height="78" fill="#0E7C86"/>
+<text x="426.0" y="319.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">Threshold</text>
+<text x="426.0" y="343.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Sens/spec/PPV/NPV, F1,</text>
+<text x="426.0" y="363.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Youden&#x27;s J + optimal t</text>
+<line x1="316" y1="262" x2="400" y2="327" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 400 327 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<line x1="704" y1="327" x2="788" y2="324" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 788 324 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<rect x="404" y="380" width="300" height="78" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="404" y="380" width="7" height="78" fill="#0E7C86"/>
+<text x="426.0" y="411.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">Calibration</text>
+<text x="426.0" y="435.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Brier score · ECE ·</text>
+<text x="426.0" y="455.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">10-bin reliability table</text>
+<line x1="316" y1="262" x2="400" y2="419" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 400 419 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<line x1="704" y1="419" x2="788" y2="324" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 788 324 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<rect x="404" y="472" width="300" height="78" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="404" y="472" width="7" height="78" fill="#0E7C86"/>
+<text x="426.0" y="503.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">Clinical utility</text>
+<text x="426.0" y="527.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Decision curve vs treat-</text>
+<text x="426.0" y="547.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">all / treat-none</text>
+<line x1="316" y1="262" x2="400" y2="511" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 400 511 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<line x1="704" y1="511" x2="788" y2="324" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 788 324 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<text x="404.0" y="568.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#5C6B7A" text-anchor="start">metrics.py — one function per quantity</text>
+<rect x="792" y="196" width="384" height="128" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="792" y="196" width="7" height="128" fill="#0E7C86"/>
+<text x="814.0" y="227.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">Uncertainty · bootstrap.py</text>
+<text x="814.0" y="251.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Seeded percentile bootstrap 95% CIs for AUC,</text>
+<text x="814.0" y="271.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">sensitivity, specificity (demo: 1000 resamples,</text>
+<text x="814.0" y="291.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">seed 42 — exactly reproducible).</text>
+<rect x="792" y="368" width="384" height="128" fill="#EEF4F7" stroke="#12355B" stroke-width="1.25"/>
+<rect x="792" y="368" width="7" height="128" fill="#E4572E"/>
+<text x="814.0" y="399.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#12355B" text-anchor="start">Compare · delong.py  →  report.py</text>
+<text x="814.0" y="423.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Paired DeLong test for two models on the same</text>
+<text x="814.0" y="443.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">cases; subgroup tables; Markdown / JSON report</text>
+<text x="814.0" y="463.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">and a Persian RTL web UI (stdlib HTTP).</text>
+<line x1="984" y1="324" x2="984" y2="364" stroke="#12355B" stroke-width="1.75"/>
+<path d="M 984 364 l -9 -4.5 l 0 9 z" fill="#12355B"/>
+<text x="64.0" y="596.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#12355B" text-anchor="start">Honest scope: an evaluation-toolkit demo, not a medical device and not a substitute for clinical validation. All bundled data is synthetic and labelled SYNTHETIC.</text>
+</svg>

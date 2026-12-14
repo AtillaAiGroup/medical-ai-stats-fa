@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img">
+<title>Medical ML evaluation on synthetic demo data: ROC, calibration and decision curve</title>
+<rect width="1240" height="800" fill="#FFFFFF"/>
+<rect width="1240" height="10" fill="#12355B"/>
+<text x="64.0" y="66.0" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86" text-anchor="start" letter-spacing="2.5">MEDICAL-AI-STATS-FA · DEMO EVALUATION</text>
+<text x="64.0" y="118.0" font-family="Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#12355B" text-anchor="start">Discrimination is not calibration.</text>
+<text x="64.0" y="150.0" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#5C6B7A" text-anchor="start">SYNTHETIC demo data (n=240, 91 positive, prevalence 37.9%, seed 42) — not patients, no clinical claim.</text>
+<rect x="976" y="44" width="200" height="40" fill="none" stroke="#E4572E" stroke-width="2.5" transform="rotate(-3 1076 64)"/>
+<text x="1076.0" y="71.0" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E4572E" text-anchor="middle" letter-spacing="4">SYNTHETIC</text>
+<text x="64.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#5C6B7A" text-anchor="start" letter-spacing="1.5">ROC AUC</text>
+<text x="64.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#12355B" text-anchor="start">0.938</text>
+<text x="64.0" y="254.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#5C6B7A" text-anchor="start">95% CI 0.905–0.965</text>
+<text x="292.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#5C6B7A" text-anchor="start" letter-spacing="1.5">AVG PRECISION</text>
+<text x="292.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#12355B" text-anchor="start">0.922</text>
+<text x="292.0" y="254.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#5C6B7A" text-anchor="start">PR area, stepwise</text>
+<text x="520.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#5C6B7A" text-anchor="start" letter-spacing="1.5">BRIER</text>
+<text x="520.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#12355B" text-anchor="start">0.118</text>
+<text x="520.0" y="254.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#5C6B7A" text-anchor="start">mean (p − y)²</text>
+<text x="748.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#5C6B7A" text-anchor="start" letter-spacing="1.5">ECE</text>
+<text x="748.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#12355B" text-anchor="start">0.149</text>
+<text x="748.0" y="254.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#5C6B7A" text-anchor="start">10 calibration bins</text>
+<text x="976.0" y="196.0" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#5C6B7A" text-anchor="start" letter-spacing="1.5">SENS / SPEC @0.5</text>
+<text x="976.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#12355B" text-anchor="start">0.857 / 0.886</text>
+<text x="976.0" y="254.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13" font-weight="400" fill="#5C6B7A" text-anchor="start">TP 78 · FP 17 · TN 132 · FN 13</text>
+<line x1="64" y1="278" x2="1176" y2="278" stroke="#DCE5EC" stroke-width="1.5"/>
+<rect x="108" y="330" width="320" height="330" fill="#EEF4F7" stroke="#DCE5EC"/>
+<text x="108.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#12355B" text-anchor="start" letter-spacing="1.2">ROC CURVE</text>
+<line x1="108.0" y1="330" x2="108.0" y2="660" stroke="#DCE5EC"/>
+<text x="108.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0</text>
+<line x1="188.0" y1="330" x2="188.0" y2="660" stroke="#DCE5EC"/>
+<text x="188.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.25</text>
+<line x1="268.0" y1="330" x2="268.0" y2="660" stroke="#DCE5EC"/>
+<text x="268.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.5</text>
+<line x1="348.0" y1="330" x2="348.0" y2="660" stroke="#DCE5EC"/>
+<text x="348.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.75</text>
+<line x1="428.0" y1="330" x2="428.0" y2="660" stroke="#DCE5EC"/>
+<text x="428.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">1</text>
+<line x1="108" y1="660.0" x2="428" y2="660.0" stroke="#DCE5EC"/>
+<text x="99.0" y="664.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0</text>
+<line x1="108" y1="577.5" x2="428" y2="577.5" stroke="#DCE5EC"/>
+<text x="99.0" y="581.5" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.25</text>
+<line x1="108" y1="495.0" x2="428" y2="495.0" stroke="#DCE5EC"/>
+<text x="99.0" y="499.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.5</text>
+<line x1="108" y1="412.5" x2="428" y2="412.5" stroke="#DCE5EC"/>
+<text x="99.0" y="416.5" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.75</text>
+<line x1="108" y1="330.0" x2="428" y2="330.0" stroke="#DCE5EC"/>
+<text x="99.0" y="334.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">1</text>
+<text x="268.0" y="708.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">false positive rate</text>
+<text x="64" y="495.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5C6B7A" text-anchor="middle" transform="rotate(-90 64 495.0)">true positive rate</text>
+<polyline points="108.0,660.0 428.0,330.0" fill="none" stroke="#5C6B7A" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="108.0,660.0 108.0,656.4 108.0,652.7 108.0,649.1 108.0,645.5 108.0,641.9 108.0,638.2 108.0,634.6 108.0,631.0 108.0,627.4 108.0,623.7 108.0,620.1 108.0,616.5 108.0,612.9 108.0,609.2 108.0,605.6 108.0,602.0 108.0,598.4 108.0,594.7 108.0,591.1 108.0,587.5 108.0,583.8 108.0,580.2 108.0,576.6 108.0,573.0 108.0,569.3 108.0,565.7 108.0,562.1 108.0,558.5 108.0,554.8 108.0,551.2 108.0,547.6 108.0,544.0 108.0,540.3 108.0,536.7 108.0,533.1 108.0,529.5 108.0,525.8 108.0,522.2 108.0,518.6 108.0,514.9 108.0,511.3 108.0,507.7 108.0,504.1 108.0,500.4 108.0,496.8 108.0,493.2 108.0,489.6 108.0,485.9 108.0,482.3 110.1,482.3 110.1,478.7 110.1,475.1 112.3,475.1 112.3,471.4 112.3,467.8 112.3,464.2 112.3,460.5 114.4,460.5 114.4,453.3 116.6,453.3 116.6,449.7 116.6,446.0 118.7,446.0 118.7,442.4 118.7,438.8 118.7,435.2 118.7,431.5 120.9,431.5 120.9,427.9 120.9,424.3 120.9,420.7 123.0,420.7 123.0,417.0 123.0,413.4 125.2,413.4 127.3,413.4 129.5,413.4 129.5,409.8 131.6,409.8 131.6,406.2 133.8,406.2 135.9,406.2 135.9,402.5 138.1,402.5 138.1,398.9 140.2,398.9 142.4,398.9 144.5,398.9 144.5,395.3 144.5,391.6 144.5,388.0 144.5,384.4 144.5,380.8 144.5,377.1 146.7,377.1 146.7,373.5 148.8,373.5 148.8,369.9 151.0,369.9 153.1,369.9 155.2,369.9 157.4,369.9 157.4,366.3 159.5,366.3 159.5,362.6 161.7,362.6 163.8,362.6 166.0,362.6 166.0,359.0 166.0,355.4 166.0,351.8 168.1,351.8 170.3,351.8 172.4,351.8 174.6,351.8 176.7,351.8 178.9,351.8 181.0,351.8 183.2,351.8 185.3,351.8 187.5,351.8 189.6,351.8 189.6,348.1 191.8,348.1 193.9,348.1 196.1,348.1 198.2,348.1 200.3,348.1 202.5,348.1 204.6,348.1 206.8,348.1 208.9,348.1 211.1,348.1 213.2,348.1 215.4,348.1 217.5,348.1 219.7,348.1 221.8,348.1 224.0,348.1 226.1,348.1 228.3,348.1 230.4,348.1 232.6,348.1 232.6,344.5 234.7,344.5 236.9,344.5 239.0,344.5 241.2,344.5 243.3,344.5 245.4,344.5 247.6,344.5 249.7,344.5 251.9,344.5 254.0,344.5 256.2,344.5 258.3,344.5 258.3,340.9 260.5,340.9 262.6,340.9 264.8,340.9 266.9,340.9 269.1,340.9 271.2,340.9 271.2,337.3 273.4,337.3 275.5,337.3 277.7,337.3 279.8,337.3 282.0,337.3 284.1,337.3 286.3,337.3 288.4,337.3 290.6,337.3 292.7,337.3 294.8,337.3 294.8,333.6 297.0,333.6 299.1,333.6 301.3,333.6 303.4,333.6 305.6,333.6 307.7,333.6 309.9,333.6 312.0,333.6 314.2,333.6 316.3,333.6 318.5,333.6 320.6,333.6 322.8,333.6 324.9,333.6 327.1,333.6 329.2,333.6 331.4,333.6 333.5,333.6 335.7,333.6 337.8,333.6 339.9,333.6 342.1,333.6 344.2,333.6 346.4,333.6 348.5,333.6 350.7,333.6 352.8,333.6 355.0,333.6 357.1,333.6 359.3,333.6 361.4,333.6 363.6,333.6 365.7,333.6 367.9,333.6 367.9,330.0 370.0,330.0 372.2,330.0 374.3,330.0 376.5,330.0 378.6,330.0 380.8,330.0 382.9,330.0 385.0,330.0 387.2,330.0 389.3,330.0 391.5,330.0 393.6,330.0 395.8,330.0 397.9,330.0 400.1,330.0 402.2,330.0 404.4,330.0 406.5,330.0 408.7,330.0 410.8,330.0 413.0,330.0 415.1,330.0 417.3,330.0 419.4,330.0 421.6,330.0 423.7,330.0 428.0,330.0" fill="none" stroke="#0E7C86" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="144.5" cy="377.1" r="6" fill="#E4572E" stroke="#fff" stroke-width="2"/>
+<text x="156.5" y="382.1" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#E4572E" text-anchor="start">t = 0.5</text>
+<circle cx="166.0" cy="351.8" r="6" fill="#12355B" stroke="#fff" stroke-width="2"/>
+<text x="178.0" y="356.8" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="13.5" font-weight="700" fill="#12355B" text-anchor="start">Youden t = 0.432</text>
+<text x="418.4" y="633.6" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0E7C86" text-anchor="end">AUC 0.938</text>
+<rect x="500" y="330" width="320" height="330" fill="#EEF4F7" stroke="#DCE5EC"/>
+<text x="500.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#12355B" text-anchor="start" letter-spacing="1.2">CALIBRATION (10 BINS)</text>
+<line x1="500.0" y1="330" x2="500.0" y2="660" stroke="#DCE5EC"/>
+<text x="500.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0</text>
+<line x1="580.0" y1="330" x2="580.0" y2="660" stroke="#DCE5EC"/>
+<text x="580.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.25</text>
+<line x1="660.0" y1="330" x2="660.0" y2="660" stroke="#DCE5EC"/>
+<text x="660.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.5</text>
+<line x1="740.0" y1="330" x2="740.0" y2="660" stroke="#DCE5EC"/>
+<text x="740.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.75</text>
+<line x1="820.0" y1="330" x2="820.0" y2="660" stroke="#DCE5EC"/>
+<text x="820.0" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">1</text>
+<line x1="500" y1="660.0" x2="820" y2="660.0" stroke="#DCE5EC"/>
+<text x="491.0" y="664.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0</text>
+<line x1="500" y1="577.5" x2="820" y2="577.5" stroke="#DCE5EC"/>
+<text x="491.0" y="581.5" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.25</text>
+<line x1="500" y1="495.0" x2="820" y2="495.0" stroke="#DCE5EC"/>
+<text x="491.0" y="499.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.5</text>
+<line x1="500" y1="412.5" x2="820" y2="412.5" stroke="#DCE5EC"/>
+<text x="491.0" y="416.5" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.75</text>
+<line x1="500" y1="330.0" x2="820" y2="330.0" stroke="#DCE5EC"/>
+<text x="491.0" y="334.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">1</text>
+<text x="660.0" y="708.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">mean predicted probability</text>
+<text x="456" y="495.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5C6B7A" text-anchor="middle" transform="rotate(-90 456 495.0)">observed event rate</text>
+<polyline points="500.0,660.0 820.0,330.0" fill="none" stroke="#5C6B7A" stroke-width="1.25" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polyline points="517.3,660.0 550.8,649.0 580.7,630.0 611.4,640.0 645.3,563.8 676.7,469.6 706.5,398.3 744.0,330.0 767.3,330.0 797.5,330.0" fill="none" stroke="#E4572E" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="517.3" cy="660.0" r="9.5" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="550.8" cy="649.0" r="10.0" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="580.7" cy="630.0" r="10.3" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="611.4" cy="640.0" r="10.3" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="645.3" cy="563.8" r="9.4" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="676.7" cy="469.6" r="9.6" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="706.5" cy="398.3" r="9.9" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="744.0" cy="330.0" r="8.5" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="767.3" cy="330.0" r="8.1" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<circle cx="797.5" cy="330.0" r="7.3" fill="#E4572E" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="512.8" y="353.1" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5C6B7A" text-anchor="start">marker area ∝ bin count</text>
+<text x="512.8" y="376.2" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E4572E" text-anchor="start">ECE 0.149 — visibly off-diagonal</text>
+<rect x="892" y="330" width="284" height="330" fill="#EEF4F7" stroke="#DCE5EC"/>
+<text x="892.0" y="316.0" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#12355B" text-anchor="start" letter-spacing="1.2">DECISION CURVE</text>
+<line x1="932.6" y1="330" x2="932.6" y2="660" stroke="#DCE5EC"/>
+<text x="932.6" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.1</text>
+<line x1="990.5" y1="330" x2="990.5" y2="660" stroke="#DCE5EC"/>
+<text x="990.5" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.2</text>
+<line x1="1048.5" y1="330" x2="1048.5" y2="660" stroke="#DCE5EC"/>
+<text x="1048.5" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.3</text>
+<line x1="1106.4" y1="330" x2="1106.4" y2="660" stroke="#DCE5EC"/>
+<text x="1106.4" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.4</text>
+<line x1="1164.4" y1="330" x2="1164.4" y2="660" stroke="#DCE5EC"/>
+<text x="1164.4" y="682.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">0.5</text>
+<line x1="892" y1="628.3" x2="1176" y2="628.3" stroke="#DCE5EC"/>
+<text x="883.0" y="632.3" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">-0.2</text>
+<line x1="892" y1="525.4" x2="1176" y2="525.4" stroke="#DCE5EC"/>
+<text x="883.0" y="529.4" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0</text>
+<line x1="892" y1="474.0" x2="1176" y2="474.0" stroke="#DCE5EC"/>
+<text x="883.0" y="478.0" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.1</text>
+<line x1="892" y1="422.6" x2="1176" y2="422.6" stroke="#DCE5EC"/>
+<text x="883.0" y="426.6" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.2</text>
+<line x1="892" y1="371.1" x2="1176" y2="371.1" stroke="#DCE5EC"/>
+<text x="883.0" y="375.1" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="12.5" font-weight="400" fill="#5C6B7A" text-anchor="end">0.3</text>
+<text x="1034.0" y="708.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="middle">threshold probability</text>
+<text x="848" y="495.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#5C6B7A" text-anchor="middle" transform="rotate(-90 848 495.0)">net benefit</text>
+<polyline points="903.6,347.2 932.6,365.9 961.6,386.8 990.5,410.2 1019.5,436.9 1048.5,467.3 1077.5,502.4 1106.4,543.3 1135.4,591.7 1164.4,649.7" fill="none" stroke="#5C6B7A" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<polyline points="892.0,525.4 1176.0,525.4" fill="none" stroke="#12355B" stroke-width="1.25" stroke-linejoin="round"/>
+<polyline points="903.6,345.9 932.6,360.0 961.6,374.9 990.5,383.5 1019.5,393.3 1048.5,398.7 1077.5,398.8 1106.4,391.9 1135.4,395.3 1164.4,394.7" fill="none" stroke="#0E7C86" stroke-width="3" stroke-linejoin="round"/>
+<text x="1048.5" y="363.4" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86" text-anchor="start">model</text>
+<text x="1048.5" y="502.3" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#5C6B7A" text-anchor="start">treat all</text>
+<text x="1048.5" y="548.6" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#12355B" text-anchor="start">treat none</text>
+<text x="64.0" y="760.0" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#5C6B7A" text-anchor="start">Source: evaluate_dataset(synthetic_dataset(240, seed=42), bootstrap=1000) via scripts/make_figures.py · pure-stdlib formulas, each auditable in the docstrings.</text>
+</svg>
